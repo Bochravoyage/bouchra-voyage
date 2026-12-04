@@ -1,164 +1,761 @@
+
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#123d35">
-<title>بشرى فوياج | عمرة رمضان 2027</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#102d27">
+  <title>بشرى فوياج | BOUCHRA VOYAGE</title>
+  <meta name="description" content="بشرى فوياج للسياحة والأسفار - برامج العمرة والحج والرحلات السياحية">
 
-<style>
-*{box-sizing:border-box}
-body{margin:0;font-family:Tahoma,Arial,sans-serif;background:#f8f6ef;color:#183b32;line-height:1.8}
-.hero{background:linear-gradient(135deg,#092f27ee,#176653dd);color:#fff;text-align:center;padding:28px 18px 65px}
-.logo{width:150px;height:150px;object-fit:contain;background:#fff;border-radius:50%;padding:5px}
-.brand{font-size:30px;font-weight:bold;margin:8px 0 0}
-.en{direction:ltr;color:#e8c77d;margin:0}
-.hero h1{color:#e8c77d;font-size:34px;margin:28px 0 8px}
-.hero p{max-width:650px;margin:8px auto 22px}
-.btn{display:inline-block;background:#d8b56b;color:#123d35;padding:12px 28px;border-radius:9px;text-decoration:none;font-weight:bold}
-section{padding:42px 6%}
-h2{text-align:center;color:#155344;margin-top:0}
-.features{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;max-width:1000px;margin:auto}
-.card,.form{background:#fff;padding:20px;border-radius:14px;text-align:center;box-shadow:0 3px 14px #0000000c}
-.form{max-width:620px;margin:auto;text-align:right}
-label{display:block;font-weight:bold;margin:13px 0 5px}
-input,select,textarea{width:100%;padding:13px;border:1px solid #ccc;border-radius:8px;font:inherit;background:white}
-button{width:100%;padding:15px;background:#155344;color:#fff;border:0;border-radius:9px;font-size:17px;margin-top:20px;cursor:pointer}
-.hint{text-align:center;color:#555;font-size:14px}
-.contact{background:#103d32;color:#fff;text-align:center;padding:28px}
-.contact h2{color:#e8c77d}
-.contact a{color:#e8c77d;font-size:21px;text-decoration:none}
-footer{text-align:center;padding:15px;color:#777;font-size:13px}
+  <style>
+    :root {
+      --green: #123b32;
+      --green-dark: #0b2923;
+      --gold: #c9a45c;
+      --cream: #f8f5ed;
+      --text: #24332e;
+      --white: #fff;
+    }
 
-@media(max-width:650px){
-.features{grid-template-columns:1fr}
-.hero h1{font-size:28px}
-.logo{width:130px;height:130px}
-}
-</style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Tahoma, Arial, sans-serif;
+      background: var(--cream);
+      color: var(--text);
+      line-height: 1.8;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .container {
+      width: min(1120px, 92%);
+      margin: auto;
+    }
+
+    header {
+      background: var(--green-dark);
+      color: white;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 3px 15px #0002;
+    }
+
+    .navbar {
+      min-height: 78px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .brand img {
+      width: 58px;
+      height: 58px;
+      object-fit: contain;
+      border-radius: 50%;
+      background: white;
+    }
+
+    .brand strong {
+      display: block;
+      color: var(--gold);
+      font-size: 20px;
+    }
+
+    .brand small {
+      display: block;
+      font-size: 10px;
+      letter-spacing: 1px;
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+      font-size: 14px;
+    }
+
+    nav a:hover {
+      color: var(--gold);
+    }
+
+    .menu-btn {
+      display: none;
+      background: none;
+      color: white;
+      border: 0;
+      font-size: 28px;
+      cursor: pointer;
+    }
+
+    .hero {
+      min-height: 570px;
+      display: flex;
+      align-items: center;
+      text-align: center;
+      color: white;
+      background:
+        linear-gradient(90deg, #071d19dd, #071d19a8),
+        url("kaaba.jpg") center/cover no-repeat;
+    }
+
+    .hero-content {
+      max-width: 780px;
+      margin: auto;
+      padding: 80px 15px;
+    }
+
+    .hero h1 {
+      font-size: clamp(32px, 6vw, 58px);
+      color: var(--gold);
+      margin-bottom: 15px;
+    }
+
+    .hero h2 {
+      font-size: clamp(22px, 4vw, 34px);
+      margin-bottom: 18px;
+    }
+
+    .hero p {
+      font-size: 17px;
+      margin-bottom: 30px;
+      color: #f2eee4;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 28px;
+      border-radius: 30px;
+      background: var(--gold);
+      color: #172b25;
+      font-weight: bold;
+      transition: .3s;
+      border: none;
+      cursor: pointer;
+      font-size: 15px;
+      font-family: inherit;
+    }
+
+    .btn:hover {
+      transform: translateY(-3px);
+      background: #dfbd78;
+    }
+
+    .btn-outline {
+      background: transparent;
+      border: 1px solid var(--gold);
+      color: white;
+      margin-right: 8px;
+    }
+
+    section {
+      padding: 75px 0;
+      scroll-margin-top: 85px;
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    .section-title h2 {
+      color: var(--green);
+      font-size: 32px;
+      margin-bottom: 8px;
+    }
+
+    .section-title span {
+      display: block;
+      width: 65px;
+      height: 3px;
+      background: var(--gold);
+      margin: 12px auto;
+    }
+
+    .section-title p {
+      color: #69736e;
+    }
+
+    .about {
+      text-align: center;
+      max-width: 850px;
+      margin: auto;
+    }
+
+    .about p {
+      font-size: 17px;
+      color: #59645f;
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+
+    .service-card {
+      background: white;
+      padding: 30px 22px;
+      text-align: center;
+      border-radius: 14px;
+      box-shadow: 0 5px 22px #102d2710;
+      border-bottom: 3px solid var(--gold);
+    }
+
+    .service-icon {
+      font-size: 38px;
+      margin-bottom: 12px;
+    }
+
+    .service-card h3 {
+      color: var(--green);
+      margin-bottom: 10px;
+    }
+
+    .service-card p {
+      color: #68736e;
+      font-size: 14px;
+    }
+
+    .programs {
+      background: #f0ede4;
+    }
+
+    .program-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .program-card {
+      background: white;
+      border-radius: 13px;
+      padding: 24px 18px;
+      text-align: center;
+      box-shadow: 0 5px 18px #0000000c;
+      transition: .3s;
+      border: 1px solid #eee8da;
+    }
+
+    .program-card:hover {
+      transform: translateY(-5px);
+      border-color: var(--gold);
+    }
+
+    .program-card h3 {
+      color: var(--green);
+      font-size: 18px;
+      margin-bottom: 15px;
+    }
+
+    .program-card .btn {
+      padding: 9px 20px;
+      font-size: 13px;
+    }
+
+    .registration {
+      background: white;
+    }
+
+    .form-box {
+      max-width: 700px;
+      margin: auto;
+      background: var(--cream);
+      padding: 30px;
+      border-radius: 16px;
+      border: 1px solid #e8e0cf;
+    }
+
+    .form-box label {
+      display: block;
+      margin: 13px 0 6px;
+      font-weight: bold;
+      color: var(--green);
+    }
+
+    .form-box input,
+    .form-box select,
+    .form-box textarea {
+      width: 100%;
+      padding: 13px;
+      border: 1px solid #d8d4c9;
+      border-radius: 8px;
+      background: white;
+      font-family: inherit;
+      font-size: 15px;
+      outline: none;
+    }
+
+    .form-box input:focus,
+    .form-box select:focus,
+    .form-box textarea:focus {
+      border-color: var(--gold);
+    }
+
+    .form-box textarea {
+      resize: vertical;
+      min-height: 100px;
+    }
+
+    .form-box button {
+      width: 100%;
+      margin-top: 22px;
+    }
+
+    .faq-list {
+      max-width: 800px;
+      margin: auto;
+    }
+
+    .faq-list details {
+      background: white;
+      padding: 18px 22px;
+      margin-bottom: 12px;
+      border-radius: 10px;
+      border: 1px solid #e9e4d8;
+    }
+
+    .faq-list summary {
+      color: var(--green);
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    .faq-list p {
+      color: #68736e;
+      padding-top: 12px;
+    }
+
+    .contact {
+      background: var(--green);
+      color: white;
+      text-align: center;
+    }
+
+    .contact h2 {
+      color: var(--gold);
+      margin-bottom: 15px;
+    }
+
+    .contact p {
+      margin: 8px 0;
+    }
+
+    .social-links {
+      margin-top: 20px;
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .social-links a {
+      border: 1px solid var(--gold);
+      padding: 8px 18px;
+      border-radius: 25px;
+    }
+
+    .social-links a:hover {
+      background: var(--gold);
+      color: var(--green-dark);
+    }
+
+    footer {
+      background: #071d19;
+      color: #ddd;
+      text-align: center;
+      padding: 20px 10px;
+      font-size: 13px;
+    }
+
+    .whatsapp-float {
+      position: fixed;
+      bottom: 22px;
+      left: 22px;
+      z-index: 999;
+      width: 58px;
+      height: 58px;
+      border-radius: 50%;
+      background: #25d366;
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 29px;
+      box-shadow: 0 4px 15px #0003;
+    }
+
+    @media (max-width: 850px) {
+      .program-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      nav {
+        gap: 12px;
+      }
+    }
+
+    @media (max-width: 650px) {
+      .navbar {
+        min-height: 70px;
+      }
+
+      .menu-btn {
+        display: block;
+      }
+
+      nav {
+        display: none;
+        position: absolute;
+        top: 70px;
+        right: 0;
+        left: 0;
+        background: var(--green-dark);
+        padding: 18px;
+        flex-direction: column;
+        align-items: stretch;
+        text-align: center;
+      }
+
+      nav.open {
+        display: flex;
+      }
+
+      .brand img {
+        width: 48px;
+        height: 48px;
+      }
+
+      .brand strong {
+        font-size: 17px;
+      }
+
+      .hero {
+        min-height: 500px;
+      }
+
+      .services-grid,
+      .program-grid {
+        grid-template-columns: 1fr;
+      }
+
+      section {
+        padding: 55px 0;
+      }
+
+      .form-box {
+        padding: 20px;
+      }
+
+      .btn-outline {
+        margin: 12px 0 0;
+      }
+    }
+  </style>
 </head>
 
 <body>
 
-<header class="hero">
-<img class="logo" src="IMG-20260725-WA0024.jpg" alt="شعار بشرى فوياج">
+  <header>
+    <div class="container navbar">
+      <a href="#home" class="brand">
+        <img src="IMG-20260725-WA0024.jpg" alt="شعار بشرى فوياج">
+        <div>
+          <strong>بشرى فوياج</strong>
+          <small>BOUCHRA VOYAGE · TOURISME & VOYAGES</small>
+        </div>
+      </a>
 
-<div class="brand">بشرى فوياج</div>
-<p class="en">BOUCHRA VOYAGE · TOURISME & VOYAGES</p>
+      <button class="menu-btn" id="menuBtn" aria-label="فتح القائمة">☰</button>
 
-<h1>عمرة رمضان 2027</h1>
+      <nav id="mainNav">
+        <a href="#home">الرئيسية</a>
+        <a href="#about">من نحن</a>
+        <a href="#services">خدماتنا</a>
+        <a href="#programs">البرامج</a>
+        <a href="#faq">الأسئلة الشائعة</a>
+        <a href="#registration">التسجيل</a>
+      </nav>
+    </div>
+  </header>
 
-<p>
-رحلتكم إلى بيت الله الحرام تبدأ معنا.
-اتركوا بياناتكم للتسجيل الأولي وسنتواصل معكم لتقديم تفاصيل البرامج والأسعار.
-</p>
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <h1>بشرى فوياج</h1>
+        <h2>رحلتكم إلى البقاع المقدسة تبدأ معنا</h2>
+        <p>
+          نرافقكم في رحلتكم الإيمانية بكل عناية واهتمام،
+          ونسعى لتوفير تجربة عمرة مريحة ومميزة.
+        </p>
+        <a href="#programs" class="btn">اكتشف برامج العمرة</a>
+        <a href="#registration" class="btn btn-outline">سجل الآن</a>
+      </div>
+    </section>
 
-<a class="btn" href="#register">سجّل اهتمامك الآن</a>
-</header>
+    <section id="about">
+      <div class="container">
+        <div class="section-title">
+          <h2>من نحن</h2>
+          <span></span>
+        </div>
+        <div class="about">
+          <p>
+            بشرى فوياج وكالة سياحية وأسفار بالجلفة،
+            نعمل على مرافقة زبائننا وتنظيم رحلاتهم،
+            مع الاهتمام بالتفاصيل وتقديم خدمات سياحية مميزة.
+          </p>
+        </div>
+      </div>
+    </section>
 
-<section>
-<h2>بشرى فوياج… رحلتكم بأمان وراحة</h2>
+    <section id="services">
+      <div class="container">
+        <div class="section-title">
+          <h2>خدماتنا</h2>
+          <span></span>
+          <p>خدماتنا من أجل رحلة مريحة ومنظمة</p>
+        </div>
 
-<div class="features">
+        <div class="services-grid">
+          <div class="service-card">
+            <div class="service-icon">🕋</div>
+            <h3>برامج العمرة</h3>
+            <p>برامج متنوعة للعمرة على مدار الموسم.</p>
+          </div>
 
-<div class="card">
-<h3>✦ برامج متنوعة</h3>
-<p>اختيار مدة العمرة المناسبة لكم حسب البرامج المتاحة.</p>
-</div>
+          <div class="service-card">
+            <div class="service-icon">✈️</div>
+            <h3>الرحلات السياحية</h3>
+            <p>تنظيم الرحلات والبرامج السياحية.</p>
+          </div>
 
-<div class="card">
-<h3>☎ تواصل مباشر</h3>
-<p>نتواصل معكم عبر واتساب لتأكيد المعلومات.</p>
-</div>
+          <div class="service-card">
+            <div class="service-icon">🤝</div>
+            <h3>مرافقة الزبائن</h3>
+            <p>متابعة واستقبال استفساراتكم ومساعدتكم.</p>
+          </div>
+        </div>
+      </div>
+    </section>
 
-<div class="card">
-<h3>✦ تسجيل أولي</h3>
-<p>أرسلوا بياناتكم واهتمامكم دون دفع عبر هذه الاستمارة.</p>
-</div>
+    <section class="programs" id="programs">
+      <div class="container">
+        <div class="section-title">
+          <h2>برامج العمرة رمضان 2027</h2>
+          <span></span>
+          <p>اختر البرنامج المناسب لك وسجل طلبك</p>
+        </div>
 
-</div>
-</section>
+        <div class="program-grid" id="programGrid"></div>
+      </div>
+    </section>
 
-<section id="register" style="background:#eeeee5">
+    <section class="registration" id="registration">
+      <div class="container">
+        <div class="section-title">
+          <h2>التسجيل والاستفسار</h2>
+          <span></span>
+          <p>املأ المعلومات وسنستقبل طلبك عبر واتساب</p>
+        </div>
 
-<h2>استمارة التسجيل الأولي</h2>
+        <div class="form-box">
+          <form id="registrationForm">
+            <label for="fullname">الاسم واللقب</label>
+            <input type="text" id="fullname" placeholder="أدخل الاسم واللقب" required>
 
-<div class="form">
+            <label for="phone">رقم الهاتف</label>
+            <input type="tel" id="phone" placeholder="أدخل رقم الهاتف" required>
 
-<form id="regForm">
+            <label for="count">عدد المعتمرين</label>
+            <input type="number" id="count" min="1" value="1" required>
 
-<label for="name">الاسم واللقب</label>
-<input id="name" required autocomplete="name" placeholder="أدخل الاسم واللقب">
+            <label for="program">اختر برنامج العمرة</label>
+            <select id="program" required>
+              <option value="">اختر البرنامج</option>
+            </select>
 
-<label for="phone">رقم الهاتف</label>
-<input id="phone" type="tel" required autocomplete="tel" placeholder="أدخل رقم الهاتف">
+            <label for="notes">ملاحظات إضافية</label>
+            <textarea id="notes" placeholder="اكتب استفسارك أو ملاحظاتك هنا"></textarea>
 
-<label for="people">عدد المعتمرين</label>
-<select id="people">
-<option>1</option>
-<option>2</option>
-<option>3</option>
-<option>4</option>
-<option>5 أو أكثر</option>
-</select>
+            <button type="submit" class="btn">إرسال طلب التسجيل عبر واتساب</button>
+          </form>
+        </div>
+      </div>
+    </section>
 
-<label for="program">البرنامج المفضل</label>
-<select id="program">
-<option>لم أحدد بعد</option>
-<option>25 شعبان + 03 رمضان</option>
-<option>10 شعبان + 10 رمضان</option>
-<option>07 شعبان + 07 رمضان</option>
-<option>55/65 يوم رمضان</option>
-<option>45 يوم رمضان</option>
-<option>15 الأولى / أوسط رمضان</option>
-<option>35 يوم ابتداءً من 05 رمضان</option>
-<option>20 الأخيرة رمضان</option>
-<option>15 الأخيرة رمضان</option>
-<option>20 رمضان + 10 شوال</option>
-<option>15 رمضان + 15 شوال</option>
-<option>05 رمضان + 15 شوال</option>
-<option>15 شوال مباشر</option>
-<option>15 شوال أردنية</option>
-</select>
+    <section id="faq">
+      <div class="container">
+        <div class="section-title">
+          <h2>الأسئلة الشائعة</h2>
+          <span></span>
+        </div>
 
-<label for="notes">ملاحظات إضافية (اختياري)</label>
-<textarea id="notes" rows="3" placeholder="اكتب ملاحظاتك هنا"></textarea>
+        <div class="faq-list">
+          <details>
+            <summary>كيف يمكنني التسجيل في العمرة؟</summary>
+            <p>اختر البرنامج المناسب واملأ استمارة التسجيل، ثم أرسل طلبك عبر واتساب.</p>
+          </details>
 
-<button type="submit">إرسال التسجيل عبر واتساب</button>
+          <details>
+            <summary>هل التسجيل عبر الموقع نهائي؟</summary>
+            <p>التسجيل عبر الموقع أولي، ويتم تأكيد التفاصيل مع الوكالة عبر التواصل المباشر.</p>
+          </details>
 
-</form>
+          <details>
+            <summary>كيف يمكنني معرفة الأسعار؟</summary>
+            <p>للاستفسار عن الأسعار والتفاصيل، يرجى التواصل مع الوكالة عبر واتساب.</p>
+          </details>
 
-<p class="hint">
-هذا تسجيل أولي لإبداء الاهتمام، وليس حجزاً مؤكداً أو تأكيداً للسعر.
-</p>
+          <details>
+            <summary>هل يمكن التسجيل لأكثر من شخص؟</summary>
+            <p>نعم، يمكنك تحديد عدد المعتمرين في استمارة التسجيل.</p>
+          </details>
+        </div>
+      </div>
+    </section>
 
-</div>
-</section>
+    <section class="contact" id="contact">
+      <div class="container">
+        <h2>تواصل معنا</h2>
+        <p>بشرى فوياج للسياحة والأسفار</p>
+        <p>📍 الجلفة – الجزائر</p>
+        <p>📞 0673420942</p>
 
-<div class="contact">
-<h2>بشرى فوياج</h2>
-<p>للاستفسار والتواصل عبر واتساب</p>
-<a href="https://wa.me/213673420942">0673420942</a>
-<p>الجلفة – الجزائر</p>
-</div>
+        <div class="social-links">
+          <a href="https://wa.me/213673420942" target="_blank" rel="noopener">واتساب</a>
+          <a href="https://www.facebook.com/share/1CUJGJARyM/" target="_blank" rel="noopener">فيسبوك</a>
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener">إنستغرام</a>
+        </div>
+      </div>
+    </section>
+  </main>
 
-<footer>© 2027 Bouchra Voyage – *nacer*جميع الحقوق محفوظة</footer>
+  <footer>
+    © 2027 Bouchra Voyage – *nacer*جميع الحقوق محفوظة
+  </footer>
 
-<script>
-document.getElementById('regForm').addEventListener('submit',function(e){
-e.preventDefault();
+  <a class="whatsapp-float"
+     href="https://wa.me/213673420942"
+     target="_blank"
+     rel="noopener"
+     aria-label="تواصل معنا عبر واتساب">✆</a>
 
-const v=id=>document.getElementById(id).value;
+  <script>
+    const programs = [
+      "25 شعبان + 03 رمضان",
+      "10 شعبان + 10 رمضان",
+      "07 شعبان + 07 رمضان",
+      "55/65 يوم رمضان",
+      "45 يوم رمضان",
+      "15 الأولى / أوسط رمضان",
+      "35 يوم ابتداءً من 05 رمضان",
+      "20 الأخيرة رمضان",
+      "15 الأخيرة رمضان",
+      "20 رمضان + 10 شوال",
+      "15 رمضان + 15 شوال",
+      "05 رمضان + 15 شوال",
+      "15 شوال مباشر",
+      "15 شوال أردنية"
+    ];
 
-let msg='تسجيل أولي – عمرة رمضان 2027\nالاسم واللقب: '+v('name')+
-'\nرقم الهاتف: '+v('phone')+
-'\nعدد المعتمرين: '+v('people')+
-'\nالمدة المفضلة: '+v('program')+
-'\nملاحظات: '+v('notes');
+    const programGrid = document.getElementById("programGrid");
+    const programSelect = document.getElementById("program");
 
-window.open('https://wa.me/213673420942?text='+encodeURIComponent(msg),'_blank');
-});
-</script>
+    programs.forEach((program) => {
+      const card = document.createElement("div");
+      card.className = "program-card";
+
+      const title = document.createElement("h3");
+      title.textContent = program;
+
+      const button = document.createElement("button");
+      button.type = "button";
+      button.className = "btn";
+      button.textContent = "اختر هذا البرنامج";
+
+      button.addEventListener("click", () => {
+        programSelect.value = program;
+        document.getElementById("registration").scrollIntoView({
+          behavior: "smooth"
+        });
+      });
+
+      card.appendChild(title);
+      card.appendChild(button);
+      programGrid.appendChild(card);
+
+      const option = document.createElement("option");
+      option.value = program;
+      option.textContent = program;
+      programSelect.appendChild(option);
+    });
+
+    document.getElementById("registrationForm").addEventListener("submit", function(event) {
+      event.preventDefault();
+
+      const name = document.getElementById("fullname").value.trim();
+      const phone = document.getElementById("phone").value.trim();
+      const count = document.getElementById("count").value;
+      const program = programSelect.value;
+      const notes = document.getElementById("notes").value.trim();
+
+      if (!name || !phone || !program) {
+        alert("يرجى ملء المعلومات المطلوبة.");
+        return;
+      }
+
+      const message =
+        "طلب تسجيل جديد - بشرى فوياج\n\n" +
+        "الاسم واللقب: " + name + "\n" +
+        "رقم الهاتف: " + phone + "\n" +
+        "عدد المعتمرين: " + count + "\n" +
+        "البرنامج: " + program + "\n" +
+        "ملاحظات: " + notes;
+
+      const whatsappURL =
+        "https://wa.me/213673420942?text=" + encodeURIComponent(message);
+
+      window.open(whatsappURL, "_blank");
+    });
+
+    const menuBtn = document.getElementById("menuBtn");
+    const mainNav = document.getElementById("mainNav");
+
+    menuBtn.addEventListener("click", () => {
+      mainNav.classList.toggle("open");
+    });
+
+    mainNav.querySelectorAll("a").forEach(link => {
+      link.addEventListener("click", () => {
+        mainNav.classList.remove("open");
+      });
+    });
+  </script>
 
 </body>
 </html>
