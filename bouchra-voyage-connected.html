@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#064b3b">
+<meta name="description" content="بشرى فوياج للسياحة والأسفار - برامج العمرة والسياحة من الجلفة، الجزائر">
+<title>بشرى فوياج | BOUCHRA VOYAGE</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--green:#064b3b;--green-dark:#033629;--green-light:#0b7056;--gold:#d5ad59;--gold-light:#f1d99d;--cream:#fbf8f0;--white:#fff;--text:#26342e;--muted:#758078;--shadow:0 12px 35px rgba(0,0,0,.09)}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:85px}
+body{font-family:'Cairo',sans-serif;background:var(--cream);color:var(--text);line-height:1.8}
+a{text-decoration:none;color:inherit}button,input,select,textarea{font:inherit}
+.container{width:min(1150px,92%);margin:auto}
+header{position:sticky;top:0;z-index:1000;background:rgba(3,54,41,.97);backdrop-filter:blur(12px);border-bottom:1px solid rgba(213,173,89,.35)}
+nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:12px;color:white}
+.brand img{width:55px;height:55px;object-fit:contain}
+.brand-name{font-size:18px;font-weight:900;color:var(--gold-light);line-height:1.3}
+.brand-name small{display:block;font-size:9px;letter-spacing:2px;color:white;font-weight:500}
+.nav-links{display:flex;align-items:center;gap:17px;list-style:none}
+.nav-links a{color:white;font-size:12px;font-weight:700;transition:.3s}
+.nav-links a:hover{color:var(--gold-light)}
+.nav-contact{background:var(--gold);color:var(--green-dark)!important;padding:9px 17px;border-radius:30px}
+.menu-btn{display:none;background:transparent;border:0;color:white;font-size:27px;cursor:pointer}
+.hero{min-height:610px;display:flex;align-items:center;text-align:center;color:white;background:linear-gradient(rgba(0,35,27,.72),rgba(0,35,27,.82)),url("kaaba.jpg") center/cover no-repeat}
+.hero-content{max-width:850px;margin:auto;padding:85px 15px}
+.hero-logo{width:105px;height:105px;object-fit:contain;margin-bottom:20px}
+.hero h1{font-size:clamp(32px,6vw,58px);color:var(--gold-light);font-weight:900;line-height:1.4}
+.hero h2{font-size:clamp(17px,3vw,25px);margin:12px 0}
+.hero p{color:#eee;font-size:16px;margin:15px auto 28px;max-width:650px}
+.hero-buttons{display:flex;justify-content:center;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;padding:12px 25px;border-radius:30px;font-weight:800;transition:.3s;cursor:pointer;border:0}
+.btn-gold{background:var(--gold);color:var(--green-dark)}
+.btn-outline{border:1px solid var(--gold-light);color:white}
+.btn:hover{transform:translateY(-3px);filter:brightness(1.06)}
+section{padding:75px 0}
+.section-heading{text-align:center;margin-bottom:40px}
+.section-heading span{color:var(--gold);font-weight:800;font-size:13px}
+.section-heading h2{color:var(--green);font-size:clamp(25px,4vw,36px);font-weight:900}
+.section-heading p{color:var(--muted);margin-top:8px}
+.about-content{max-width:850px;text-align:center;margin:auto;font-size:16px;color:#59645d}
+.about-content strong{color:var(--green)}
+.services{background:#f1eee4}
+.services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.service-card{background:white;padding:30px 20px;border-radius:18px;text-align:center;box-shadow:var(--shadow);border-bottom:3px solid var(--gold)}
+.service-icon{font-size:38px;margin-bottom:12px}
+.service-card h3{color:var(--green);margin-bottom:8px;font-size:18px}
+.service-card p{color:var(--muted);font-size:14px}
+.features-section{background:linear-gradient(135deg,#033629,#075640)}
+.features-section .section-heading h2{color:var(--gold-light)}
+.features-section .section-heading p{color:#e1e9e4}
+.feature-card{background:rgba(255,255,255,.97);border-radius:18px;padding:30px 20px;text-align:center;border-bottom:4px solid var(--gold);box-shadow:0 12px 30px rgba(0,0,0,.15);transition:.3s}
+.feature-card:hover{transform:translateY(-6px)}
+.feature-icon{font-size:43px;margin-bottom:12px}
+.feature-card h3{color:var(--green);font-size:19px;margin-bottom:8px}
+.feature-card p{color:var(--muted);font-size:14px}
+.feature-distance{display:inline-block;margin-top:12px;padding:5px 17px;border-radius:30px;background:#f4edda;color:var(--green);font-weight:900;font-size:14px}
+.programs-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.program-card{background:white;border-radius:17px;padding:25px 20px;box-shadow:var(--shadow);border:1px solid #eee8d9;transition:.3s;display:flex;flex-direction:column;align-items:center;text-align:center}
+.program-card:hover{transform:translateY(-5px);border-color:var(--gold)}
+.program-number{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:var(--green);color:var(--gold-light);font-weight:900;margin-bottom:13px}
+.program-card h3{color:var(--green);font-size:17px;margin-bottom:15px;flex:1}
+.program-card button{width:100%;background:var(--green);color:white;border:0;padding:10px;border-radius:25px;font-weight:800;cursor:pointer;transition:.3s}
+.program-card button:hover{background:var(--gold);color:var(--green-dark)}
+.registration{background:linear-gradient(135deg,var(--green-dark),var(--green));color:white}
+.registration .section-heading h2{color:var(--gold-light)}
+.registration .section-heading p{color:#d7e2dc}
+.form-box{max-width:750px;margin:auto;background:white;color:var(--text);border-radius:22px;padding:35px;box-shadow:0 20px 50px rgba(0,0,0,.2)}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.form-group{margin-bottom:17px}
+.form-group.full{grid-column:1/-1}
+.form-group label{display:block;color:var(--green);font-weight:800;font-size:14px;margin-bottom:7px}
+.form-group input,.form-group select,.form-group textarea{width:100%;padding:12px 14px;border:1px solid #ddd;border-radius:10px;outline:none;background:#fcfcfc}
+.form-group input:focus,.form-group select:focus,.form-group textarea:focus{border-color:var(--gold)}
+.submit-btn{width:100%;background:var(--gold);color:var(--green-dark);border:0;padding:14px;border-radius:30px;font-weight:900;cursor:pointer;font-size:16px}
+.submit-btn:disabled{opacity:.65;cursor:wait}
+.form-note{color:var(--muted);text-align:center;font-size:12px;margin-top:13px}
+.faq-list{max-width:800px;margin:auto}
+.faq-item{background:white;border-radius:12px;margin-bottom:12px;padding:18px 22px;box-shadow:0 5px 18px rgba(0,0,0,.04)}
+.faq-item h3{color:var(--green);font-size:16px;margin-bottom:5px}
+.faq-item p{color:var(--muted);font-size:14px}
+.contact-section{background:#f1eee4}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:25px}
+.contact-card{background:white;padding:28px;border-radius:18px;box-shadow:var(--shadow)}
+.contact-card h3{color:var(--green);margin-bottom:17px}
+.contact-line{margin:12px 0;color:#59645d}
+.contact-line strong{color:var(--green)}
+.location-button{display:inline-block;background:var(--green);color:white;padding:12px 23px;border-radius:30px;font-weight:800;margin-top:15px}
+.location-button:hover{background:var(--gold);color:var(--green-dark)}
+.social-links{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
+.social-links a{background:var(--green);color:white;padding:9px 17px;border-radius:25px;font-size:13px;font-weight:700}
+footer{background:#022d23;color:white;text-align:center;padding:30px 15px}
+footer strong{color:var(--gold-light)}
+footer p{font-size:13px;color:#c6d1cb;margin-top:5px}
+.floating-buttons{position:fixed;bottom:20px;left:18px;z-index:900;display:flex;flex-direction:column;gap:10px}
+.float-btn{width:50px;height:50px;display:grid;place-items:center;border-radius:50%;color:white;font-size:23px;box-shadow:0 5px 18px rgba(0,0,0,.2)}
+.whatsapp-float{background:#20bd65}.phone-float{background:var(--green)}
+@media(max-width:850px){
+.menu-btn{display:block}
+.nav-links{display:none;position:absolute;top:76px;right:0;left:0;background:var(--green-dark);flex-direction:column;align-items:stretch;padding:15px 6%;gap:0}
+.nav-links.active{display:flex}
+.nav-links li{padding:10px 0;border-bottom:1px solid rgba(255,255,255,.1)}
+.services-grid,.programs-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:600px){
+section{padding:55px 0}.hero{min-height:550px}
+.services-grid,.programs-grid,.contact-grid,.form-grid{grid-template-columns:1fr}
+.form-box{padding:23px 17px}.form-group.full{grid-column:auto}
+.brand-name{font-size:16px}.brand img{width:46px;height:46px}
+}
+</style>
+</head>
+<body>
+<header><div class="container"><nav>
+<a href="#home" class="brand"><img src="IMG-20260725-WA0024.jpg" alt="شعار بشرى فوياج"><div class="brand-name">بشرى فوياج<small>BOUCHRA VOYAGE</small></div></a>
+<button class="menu-btn" id="menuBtn" aria-label="فتح القائمة">☰</button>
+<ul class="nav-links" id="navLinks">
+<li><a href="#home">الرئيسية</a></li><li><a href="#about">من نحن</a></li><li><a href="#services">خدماتنا</a></li><li><a href="#programs">برامج العمرة</a></li><li><a href="#program-features">مميزات البرامج</a></li><li><a href="#registration">التسجيل</a></li><li><a href="#location">موقع الوكالة</a></li><li><a href="#contact" class="nav-contact">اتصل بنا</a></li>
+</ul>
+</nav></div></header>
+<main>
+<section class="hero" id="home"><div class="hero-content">
+<img src="IMG-20260725-WA0024.jpg" class="hero-logo" alt="شعار بشرى فوياج">
+<h1>بشرى فوياج</h1><h2>BOUCHRA VOYAGE · TOURISME & VOYAGES</h2>
+<p>رحلتكم إلى البقاع المقدسة تبدأ معنا. نرافقكم لتنظيم رحلات العمرة والسياحة بكل عناية واهتمام.</p>
+<div class="hero-buttons"><a href="#programs" class="btn btn-gold">اكتشف برامج العمرة</a><a href="#registration" class="btn btn-outline">سجل الآن</a></div>
+</div></section>
+<section id="about"><div class="container">
+<div class="section-heading"><span>من نحن</span><h2>مرحباً بكم في بشرى فوياج</h2><p>وكالتكم للسياحة والأسفار</p></div>
+<div class="about-content"><p><strong>بشرى فوياج</strong> وكالة للسياحة والأسفار مقرها بالجلفة، الجزائر. نسعى إلى تقديم خدمات سياحية مميزة وتنظيم رحلات العمرة مع الحرص على راحة المعتمرين ومرافقتهم في مختلف مراحل الرحلة.</p></div>
+</div></section>
+<section class="services" id="services"><div class="container">
+<div class="section-heading"><span>ماذا نقدم؟</span><h2>خدماتنا</h2><p>خدمات متنوعة لتنظيم رحلتكم</p></div>
+<div class="services-grid">
+<div class="service-card"><div class="service-icon">🕋</div><h3>تنظيم رحلات العمرة</h3><p>برامج عمرة متنوعة وفق المواعيد المتاحة.</p></div>
+<div class="service-card"><div class="service-icon">✈️</div><h3>حجوزات السفر</h3><p>المساعدة في تنظيم حجوزات الرحلات.</p></div>
+<div class="service-card"><div class="service-icon">🌍</div><h3>السياحة والأسفار</h3><p>خدمات سياحية وتنظيم الرحلات.</p></div>
+</div></div></section>
+<section id="programs"><div class="container">
+<div class="section-heading"><span>برامجنا</span><h2>برامج العمرة</h2><p>اختر البرنامج المناسب لك وابدأ التسجيل</p></div>
+<div class="programs-grid" id="programsGrid"></div>
+</div></section>
+<section class="features-section" id="program-features"><div class="container">
+<div class="section-heading"><span>راحة واهتمام</span><h2>مميزات برامجنا</h2><p>مع بشرى فوياج، راحتكم أولويتنا</p></div>
+<div class="services-grid">
+<div class="feature-card"><div class="feature-icon">🏨</div><h3>فنادق الجميزة</h3><p>الإقامة في فنادق الجميزة</p><span class="feature-distance">950 متر</span></div>
+<div class="feature-card"><div class="feature-icon">🍽️</div><h3>الإطعام مجاناً في شعبان</h3><p>الإطعام مجاناً خلال برامج شهر شعبان</p></div>
+<div class="feature-card"><div class="feature-icon">🌙📿</div><h3>الفطور مجاناً في رمضان</h3><p>الفطور مجاناً خلال برامج شهر رمضان</p></div>
+</div></div></section>
+<section class="registration" id="registration"><div class="container">
+<div class="section-heading"><span>خطوتك الأولى</span><h2>التسجيل في برامج العمرة</h2><p>املأ المعلومات التالية وسنتواصل معك عبر واتساب</p></div>
+<div class="form-box"><form id="registrationForm"><div class="form-grid">
+<div class="form-group"><label for="fullName">الاسم واللقب *</label><input type="text" id="fullName" required maxlength="150" placeholder="أدخل الاسم واللقب"></div>
+<div class="form-group"><label for="phone">رقم الهاتف *</label><input type="tel" id="phone" required maxlength="30" placeholder="رقم الهاتف"></div>
+<div class="form-group"><label for="count">عدد المعتمرين *</label><input type="number" id="count" min="1" max="20" value="1" required></div>
+<div class="form-group"><label for="program">برنامج العمرة *</label><select id="program" required><option value="">اختر البرنامج</option></select></div>
+<div class="form-group full"><label for="notes">ملاحظات إضافية</label><textarea id="notes" rows="3" maxlength="2000" placeholder="اكتب ملاحظاتك هنا (اختياري)"></textarea></div>
+<div class="form-group full"><button type="submit" class="submit-btn">إرسال طلب التسجيل عبر واتساب</button><p class="form-note">هذا تسجيل أولي، وسيتم تأكيد المعلومات مع الوكالة عبر واتساب.</p></div>
+</div></form></div>
+</div></section>
+<section id="faq"><div class="container">
+<div class="section-heading"><span>أسئلة متكررة</span><h2>هل لديك استفسار؟</h2></div>
+<div class="faq-list">
+<div class="faq-item"><h3>كيف يمكنني التسجيل في العمرة؟</h3><p>اختر البرنامج المناسب واملأ استمارة التسجيل، ثم أرسل طلبك عبر واتساب.</p></div>
+<div class="faq-item"><h3>هل التسجيل عبر الموقع نهائي؟</h3><p>التسجيل عبر الموقع أولي، ويتم تأكيد التفاصيل مع الوكالة.</p></div>
+<div class="faq-item"><h3>كيف أتواصل مع الوكالة؟</h3><p>يمكنكم التواصل هاتفياً أو عبر واتساب أو زيارة مقر الوكالة بالجلفة.</p></div>
+</div></div></section>
+<section class="contact-section" id="location"><div class="container">
+<div class="section-heading"><span>تفضلوا بزيارتنا</span><h2>موقع وكالة بشرى فوياج</h2><p>الجلفة – الجزائر</p></div>
+<div class="contact-grid">
+<div class="contact-card"><h3>📍 موقع الوكالة</h3><p class="contact-line"><strong>العنوان:</strong> الجلفة – الجزائر</p><p class="contact-line">يمكنكم فتح موقع الوكالة مباشرة على خرائط Google والحصول على الاتجاهات.</p>
+<a class="location-button" href="https://maps.app.goo.gl/b5NnFdBV7K4ogpHw8?g_st=ac" target="_blank" rel="noopener noreferrer">📍 افتح الموقع على Google Maps</a></div>
+<div class="contact-card" id="contact"><h3>📞 معلومات الاتصال</h3>
+<p class="contact-line"><strong>الهاتف:</strong> <a href="tel:0673420942" dir="ltr">0673420942</a></p>
+<p class="contact-line"><strong>واتساب:</strong> <a href="https://wa.me/213673420942" target="_blank" rel="noopener">تواصل معنا عبر واتساب</a></p>
+<p class="contact-line"><strong>العنوان:</strong> الجلفة – الجزائر</p>
+<div class="social-links"><a href="https://www.facebook.com/share/1CUJGJARyM/" target="_blank" rel="noopener">Facebook</a><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a></div>
+</div></div></div></section>
+</main>
+<footer><strong>بشرى فوياج | BOUCHRA VOYAGE</strong><p>الجلفة – الجزائر</p><p>© 2027 Bouchra Voyage – nacer جميع الحقوق محفوظة</p></footer>
+<div class="floating-buttons">
+<a class="float-btn whatsapp-float" href="https://wa.me/213673420942" target="_blank" rel="noopener" aria-label="واتساب">✆</a>
+<a class="float-btn phone-float" href="tel:0673420942" aria-label="اتصال">☎</a>
+</div>
+<!-- Supabase JavaScript client -->
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script>
+"use strict";
+
+// إعدادات مشروع Supabase
+const SUPABASE_URL = "https://ogvlddpfqqqrbyqxdoli.supabase.co";
+const SUPABASE_PUBLISHABLE_KEY = "sb_publishable_mmvdb4K6zqFbkZYr21volw_BwzypmDF";
+const WHATSAPP_NUMBER = "213673420942";
+
+const supabaseClient = window.supabase.createClient(
+  SUPABASE_URL,
+  SUPABASE_PUBLISHABLE_KEY
+);
+
+const programs = [
+  "25 شعبان + 03 رمضان",
+  "10 شعبان + 10 رمضان",
+  "07 شعبان + 07 رمضان",
+  "55/65 يوم رمضان",
+  "45 يوم رمضان",
+  "15 الأولى / أوسط رمضان",
+  "35 يوم ابتداءً من 05 رمضان",
+  "20 الأخيرة رمضان",
+  "15 الأخيرة رمضان",
+  "20 رمضان + 10 شوال",
+  "15 رمضان + 15 شوال",
+  "05 رمضان + 15 شوال",
+  "15 شوال مباشر",
+  "15 شوال أردنية"
+];
+
+const programsGrid = document.getElementById("programsGrid");
+const programSelect = document.getElementById("program");
+
+programs.forEach((program, index) => {
+  const card = document.createElement("article");
+  card.className = "program-card";
+
+  const number = document.createElement("div");
+  number.className = "program-number";
+  number.textContent = index + 1;
+
+  const title = document.createElement("h3");
+  title.textContent = program;
+
+  const button = document.createElement("button");
+  button.type = "button";
+  button.textContent = "التسجيل في هذا البرنامج";
+  button.addEventListener("click", () => {
+    programSelect.value = program;
+    document.getElementById("registration").scrollIntoView({ behavior: "smooth" });
+  });
+
+  card.append(number, title, button);
+  programsGrid.appendChild(card);
+
+  const option = document.createElement("option");
+  option.value = program;
+  option.textContent = program;
+  programSelect.appendChild(option);
+});
+
+// القائمة على الهاتف
+const menuBtn = document.getElementById("menuBtn");
+const navLinks = document.getElementById("navLinks");
+menuBtn.addEventListener("click", () => navLinks.classList.toggle("active"));
+document.querySelectorAll(".nav-links a").forEach(link => {
+  link.addEventListener("click", () => navLinks.classList.remove("active"));
+});
+
+// حفظ التسجيل في Supabase ثم فتح رسالة واتساب
+document.getElementById("registrationForm").addEventListener("submit", async function(event) {
+  event.preventDefault();
+
+  const form = this;
+  const submitButton = form.querySelector(".submit-btn");
+  const name = document.getElementById("fullName").value.trim();
+  const phone = document.getElementById("phone").value.trim();
+  const count = Number(document.getElementById("count").value);
+  const program = document.getElementById("program").value;
+  const notes = document.getElementById("notes").value.trim();
+
+  if (!name || !phone || !program || !Number.isInteger(count) || count < 1 || count > 20) {
+    alert("يرجى التأكد من جميع المعلومات المطلوبة. عدد المعتمرين يجب أن يكون بين 1 و20.");
+    return;
+  }
+
+  // فتح النافذة مباشرة من ضغطة المستخدم لتفادي حظر النوافذ المنبثقة
+  const whatsappWindow = window.open("about:blank", "_blank");
+
+  submitButton.disabled = true;
+  submitButton.textContent = "جارٍ حفظ التسجيل...";
+
+  try {
+    const { error } = await supabaseClient
+      .from("registrations")
+      .insert([{
+        full_name: name,
+        phone: phone,
+        passenger_count: count,
+        umrah_program: program,
+        notes: notes || null
+      }]);
+
+    if (error) throw error;
+
+    const message =
+`السلام عليكم، أريد التسجيل في وكالة بشرى فوياج.
+
+الاسم واللقب: ${name}
+رقم الهاتف: ${phone}
+عدد المعتمرين: ${count}
+برنامج العمرة: ${program}
+ملاحظات: ${notes || "لا توجد"}
+
+أرجو التواصل معي لتأكيد التسجيل.
+شكراً لكم.`;
+
+    const whatsappURL = "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(message);
+
+    alert("تم حفظ تسجيلك بنجاح. سننتقل الآن إلى واتساب.");
+    if (whatsappWindow) {
+      whatsappWindow.location.href = whatsappURL;
+    } else {
+      window.location.href = whatsappURL;
+    }
+    form.reset();
+
+  } catch (error) {
+    console.error("Supabase registration error:", error);
+    if (whatsappWindow) whatsappWindow.close();
+    alert("تعذر حفظ التسجيل في قاعدة البيانات. يرجى المحاولة مرة أخرى أو التواصل معنا عبر واتساب.");
+  } finally {
+    submitButton.disabled = false;
+    submitButton.textContent = "إرسال طلب التسجيل عبر واتساب";
+  }
+});
+</script>
+</body>
+</html>
